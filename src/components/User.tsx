@@ -6,7 +6,12 @@ import {
   DropdownItem,
   Avatar,
 } from '@nextui-org/react'
-import { Gear, SignOut, UserCircle } from '@phosphor-icons/react'
+import {
+  ChatCircleDots,
+  Gear,
+  SignOut,
+  UserCircle,
+} from '@phosphor-icons/react'
 import { useNavigate } from 'react-router-dom'
 
 export default function User() {
@@ -48,6 +53,7 @@ export default function User() {
         </DropdownItem>
         <DropdownItem
           key="contact"
+          startContent={<ChatCircleDots size={20} />}
           onPress={() =>
             navigate('/contato', {
               state: { sourcePath: window.location.pathname },

@@ -10,6 +10,7 @@ import {
   CheckCircle,
   EnvelopeSimple,
   Paperclip,
+  Phone,
   X,
 } from '@phosphor-icons/react'
 import { FormEvent, useEffect, useRef, useState } from 'react'
@@ -336,6 +337,15 @@ export function Contact() {
             className="break-all font-medium text-bunker-800 underline"
           >
             {supportEmail}
+          </a>
+        </p>
+        <p className="-mt-4 flex flex-wrap items-center gap-2 text-sm text-bunker-600">
+          <Phone size={20} /> Prefere ligar? Fale com a Philocode:{' '}
+          <a
+            href="tel:+5561984837618"
+            className="font-medium text-bunker-800 underline"
+          >
+            (61) 98483-7618
           </a>
         </p>
         <div>
