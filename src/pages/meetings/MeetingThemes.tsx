@@ -26,6 +26,7 @@ import { useNavigate } from 'react-router-dom'
 import { MeetingThemeModal } from './components/MeetingThemeModal'
 
 const itineraryDescriptions: Record<itinerary, string> = {
+  Sementinha: 'Turmas de Sementinha',
   'Pré-Eucaristia': 'Turmas de Pré-Eucaristia',
   Eucaristia: 'Turmas de Eucaristia 1 e 2',
   Crisma: 'Turmas de Crisma 1 e 2',

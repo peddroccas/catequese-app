@@ -87,6 +87,7 @@ export interface catechizingsPage {
 }
 
 export const segments = [
+  'Sementinha',
   'Pré-Eucaristia',
   'Eucaristia 1',
   'Eucaristia 2',
@@ -103,7 +104,7 @@ export const adultSegments: segment[] = ['Catequese Adultos']
 export const segmentGroups: { label: string; segments: segment[] }[] = [
   {
     label: 'Eucaristia',
-    segments: ['Pré-Eucaristia', 'Eucaristia 1', 'Eucaristia 2'],
+    segments: ['Sementinha', 'Pré-Eucaristia', 'Eucaristia 1', 'Eucaristia 2'],
   },
   { label: 'Crisma', segments: ['Crisma 1', 'Crisma 2'] },
   { label: 'Catequese Adultos', segments: ['Catequese Adultos'] },
@@ -148,6 +149,7 @@ export interface formation {
 
 // Itinerário de temas dos encontros; cada segmento segue um
 export const itineraries = [
+  'Sementinha',
   'Pré-Eucaristia',
   'Eucaristia',
   'Crisma',
@@ -157,6 +159,7 @@ export const itineraries = [
 export type itinerary = (typeof itineraries)[number]
 
 export const segmentItinerary: Record<segment, itinerary> = {
+  Sementinha: 'Sementinha',
   'Pré-Eucaristia': 'Pré-Eucaristia',
   'Eucaristia 1': 'Eucaristia',
   'Eucaristia 2': 'Eucaristia',
@@ -269,6 +272,7 @@ export interface rite {
 
 // Inscrição enviada pelo formulário público, conferida pela coordenação
 export type registrationSegment =
+  | 'SEMENTINHA'
   | 'PRE_EUCARISTIA'
   | 'EUCARISTIA'
   | 'CRISMA'

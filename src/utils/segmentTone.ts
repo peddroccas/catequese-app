@@ -13,6 +13,7 @@ export interface segmentTone {
 }
 
 const tones = {
+  sementinha: { chip: 'bg-teal-50', text: 'text-teal-700', dot: 'bg-teal-500' },
   pre: { chip: 'bg-verde-50', text: 'text-verde-700', dot: 'bg-verde-500' },
   eucaristia: { chip: 'bg-ouro-50', text: 'text-ouro-700', dot: 'bg-ouro-500' },
   crisma: {
@@ -30,6 +31,7 @@ const tones = {
 
 export function segmentTone(value?: segment | string | null): segmentTone {
   if (!value) return tones.neutro
+  if (value.startsWith('Sementinha')) return tones.sementinha
   if (value.startsWith('Pré')) return tones.pre
   if (value.startsWith('Eucaristia')) return tones.eucaristia
   if (value.startsWith('Crisma')) return tones.crisma
@@ -38,6 +40,7 @@ export function segmentTone(value?: segment | string | null): segmentTone {
 }
 
 const registrationTones: Record<registrationSegment, segmentTone> = {
+  SEMENTINHA: tones.sementinha,
   PRE_EUCARISTIA: tones.pre,
   EUCARISTIA: tones.eucaristia,
   CRISMA: tones.crisma,

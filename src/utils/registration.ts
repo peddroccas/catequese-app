@@ -18,6 +18,16 @@ export interface registrationSegmentInfo {
 
 export const registrationSegments: registrationSegmentInfo[] = [
   {
+    key: 'SEMENTINHA',
+    title: 'Sementinha',
+    description: '4 e 5 anos',
+    minAge: 4,
+    maxAge: 5,
+    classroomSegments: ['Sementinha'],
+    isAdult: false,
+    asksEucharist: false,
+  },
+  {
     key: 'PRE_EUCARISTIA',
     title: 'Pré-Eucaristia',
     description: '6 e 7 anos',

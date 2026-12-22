@@ -250,7 +250,7 @@ export function Registrations() {
                 : 'Etapas desmarcadas aparecem como encerradas no formulário.'}
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {registrationSegments.map((item) => {
             const isChecked = openSegments.includes(item.key)
 
